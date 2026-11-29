@@ -402,6 +402,7 @@
 
 ## Rust 
 
+- [HBlanqueto/barrierkit](https://github.com/HBlanqueto/barrierkit) - Experimental Rust UI toolkit with SwiftUI's look and behavior.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze) - Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).
 - [storytold/texturecraft](https://github.com/storytold/texturecraft) - TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust
 - [kylejckson/PaintFE](https://github.com/kylejckson/PaintFE) - A lightweight image editor for Windows, MacOS, Linux with a focus on intuitive use and modern UI design. Features layers, filters, brushes, selection tools, color adjustments, animated images support,
