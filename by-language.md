@@ -402,6 +402,7 @@
 
 ## Rust 
 
+- [laravel/rust-framework](https://github.com/laravel/rust-framework) - Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
 - [HBlanqueto/barrierkit](https://github.com/HBlanqueto/barrierkit) - Experimental Rust UI toolkit with SwiftUI's look and behavior.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze) - Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).
 - [storytold/texturecraft](https://github.com/storytold/texturecraft) - TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust
@@ -1066,7 +1067,8 @@
 
 ## TypeScript 
 
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything with agents, from app behavior down to native binaries.
+- [laravel/rust](https://github.com/laravel/rust) - Laravel Rust is a full-stack web framework for ambitious applications.
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [noFAYZ/zuno](https://github.com/noFAYZ/zuno) - 👻 ZUNO  - A desktop music client that integrates with YouTube Music for Windows, MacOS & Linux.
 - [Khalzz/d-saster](https://github.com/Khalzz/d-saster) - A ttrpg playing system based on Tauri (React and Tailwind) and using Steamworks for connectivity.
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - The open-source CapCut alternative
